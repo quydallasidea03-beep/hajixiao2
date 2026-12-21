@@ -2,9 +2,7 @@ package com.hajixiao
 
 import java.io.BufferedReader
 
-data class Region(val start: Long, val end: Long, val perms: String, val n
-> data class Region(val start: Long, val end: Long, val perms: String, val n
-ame: String)
+data class Region(val start: Long, val end: Long, val perms: String, val name: String)
 
 object RootShell {
     fun exec(cmd: String): String? {
